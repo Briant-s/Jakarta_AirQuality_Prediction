@@ -8,3 +8,4 @@ wheels/
 
 # Virtual environments
 .venv
+notebooks/4. data_mining.ipynb
